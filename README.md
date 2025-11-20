@@ -2,7 +2,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat&logo=python)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat&logo=windows)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat)
 ![Category](https://img.shields.io/badge/Category-Security%20Tool-orange?style=flat)
 
 > 🛡️ **Systems Engineering Project** — This tool demonstrates low-level file handling, cryptographic verification, and OS-level API interaction without external dependencies.
